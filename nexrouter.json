@@ -1,0 +1,42 @@
+{
+  "app": {
+    "name": "ASTRION",
+    "mount": "#app",
+    "defaultRoute": "home"
+  },
+
+  "routing": {
+    "mode": "hash",
+    "updateUrl": true,
+    "scrollToTop": true,
+    "notFoundRoute": "not-found"
+  },
+
+  "source": {
+    "adapter": "static",
+    "basePath": "./pages/",
+    "cache": "no-store"
+  },
+
+  "routes": {
+    "home": {
+      "file": "home.html",
+      "title": "Start"
+    },
+
+    "missions": {
+      "file": "missions.html",
+      "title": "Missions"
+    },
+
+    "about": {
+      "file": "about.html",
+      "title": "About us"
+    },
+
+    "not-found": {
+      "file": "404.html",
+      "title": "Not Found"
+    }
+  }
+}
