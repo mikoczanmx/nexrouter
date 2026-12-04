@@ -39,7 +39,8 @@ and navigation settings.
 
 ## License
 
-NexRouter Basic - Open source GNU v3
+NexRouter Basic - Open source GNU v3.
+
 NexRouter Pro (paid & advanced edition) - comming soon.
 
 ## NexRouter Pro – Development Roadmap
